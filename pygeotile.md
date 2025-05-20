@@ -6,6 +6,6 @@ https://github.com/geometalab/pyGeoTile
 
 ## What and Why
 
-This is just a dependency package needed by input-remapper. It used to exist in Portage but I suspect because it hasn't been updated in many years it got removed, and I didn't find any overlays which provided it. Until now I was installing it manually with `--break-systempackages`, which as the name implies isn't ideal.
+This is just a dependency package needed by input-remapper. It used to exist in Portage but I suspect because it hasn't been updated in many years it got removed, and I didn't find any overlays which provided it. Until now I was installing it manually with `--break-system-packages`, which as the name implies isn't ideal.
 
 Rewriting the ebuild for input-remapper was the push to finally write an ebuild for this package as well.
